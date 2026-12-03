@@ -27,4 +27,4 @@ Open the notebooks in Google Colab or Jupyter and run all cells. The dataset is 
 
 ## Author
 
-Shaden Essam, with Team 16
+Shaden Essam
